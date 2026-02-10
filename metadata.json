@@ -1,0 +1,5 @@
+{
+  "name": "GSM Performance Portal",
+  "description": "Portail de connexion pour agents GSM Performance avec authentification et tableau de bord.",
+  "requestFramePermissions": []
+}
